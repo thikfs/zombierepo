@@ -1,0 +1,30 @@
+{
+  "name": "bookingagent-pro-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "netlify build",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@netlify/functions": "^4.1.12",
+    "@supabase/supabase-js": "^2.49.1",
+    "openai": "^4.83.0",
+    "resend": "^4.0.0",
+    "zod": "^3.24.1",
+    "franc-min": "^6.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.19.0",
+    "@types/node": "^20.17.17",
+    "eslint": "^9.19.0",
+    "typescript": "^5.7.3"
+  }
+}
+
